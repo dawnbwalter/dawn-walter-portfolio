@@ -6,7 +6,7 @@ footer: © 2026 Dawn Walter
 
 eyebrow: Senior Content Designer
 headline: Clear, user-centred content for complex products and services.
-intro: My experience spans content design, technical writing, content writing and content strategy, most recently on QuickBooks tax products at Intuit.
+intro: My experience spans content design, technical writing, content writing, and content strategy, most recently on QuickBooks tax products at Intuit.
 
 focus_areas:
   - Fintech

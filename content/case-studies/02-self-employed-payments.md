@@ -18,7 +18,7 @@ logo: images/logo-intuit-quickbooks.png
 logo_alt: Intuit QuickBooks
 hero_image: images/case-self-employed-payments.png
 hero_alt: Early QuickBooks design for the Q2 estimated tax payment, with Q1 to Q4 estimates listed below. The Q2 period runs from April 1 to May 31, which is not a calendar quarter.
-hero_caption: Early designs confused users. "Quarterly" (Q1, Q2 and so on) violated their mental model.
+hero_caption: Early designs confused users. "Quarterly" (Q1, Q2, and so on) violated their mental model.
 
 project: Intuit QuickBooks US Business Tax – Self-employed Payments
 ---
@@ -38,7 +38,7 @@ When the UX designer presented early designs, users were confused and angry abou
 ## What I did
 
 1. Researched what the IRS called these payment periods.
-2. Persuaded our Brand Marketing partner to change the new product name, based on my findings, user reactions and Intuit's content guidelines.
+2. Persuaded our Brand Marketing partner to change the new product name, based on my findings, user reactions, and Intuit's content guidelines.
 3. Persuaded the Product Manager to lead with actual dates. I explained that "quarterly" violated users' mental model of four equal periods. Sole proprietors reacted so strongly because they're managing tight cashflows and thinking in real calendar months.
 
 ## Outcome
