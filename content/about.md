@@ -31,7 +31,7 @@ experience:
       - Owned content design across complex, regulated QuickBooks Sales Tax and Business Tax experiences, serving a potential 6M US customers across evolving product journeys.
       - Shaped product direction from discovery through delivery, bringing content design into early problem definition, concept development, prototyping, and user-facing experiences.
       - Championed accessible, inclusive content, applying WCAG standards to product decisions and achieving Intuit Accessibility Champion Level 2.
-      - Participated in and led user research to uncover user needs, applying qualitative and quantitative insights to content decisions, identifying pain points, validating approaches, and strengthening comprehension and user trust.
+      - Uncovered user needs through user research I participated in and led, and used the insights to shape content decisions, validate approaches, improve comprehension, and build trust.
       - Translated complex tax and accounting concepts into clear, actionable experiences, balancing user comprehension, business goals, regulatory requirements, and product constraints.
       - Directed content strategy across multidisciplinary product teams, partnering with Product, Design, Engineering, Research, Legal, and Marketing to clarify problems, challenge assumptions, and drive decisions.
       - Defined and applied reusable content patterns and design-system guidance, improving consistency across journeys while helping teams solve recurring UX content problems at scale.
