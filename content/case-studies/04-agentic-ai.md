@@ -7,11 +7,13 @@ card_title: Writing AI explanations customers could trust, at scale
 card_product: Intuit QuickBooks · US Sales Tax – Agentic AI
 card_outcome: 100K+ customers in 3 months
 card_image: images/case-agentic-ai.png
+card_image_whole: true   # show the whole image, scaled down, so the full message fits
 
 # Top of the case study page
 logo: images/logo-intuit-quickbooks.png
 logo_alt: Intuit QuickBooks
 hero_image: images/case-agentic-ai.png
+hero_half: true   # show the image at about half size
 hero_alt: Sales Tax AI message reading "Pre-file check found 2 transactions to review." Below it, a table row shows $95.10 with the explanation "A Shopify fee increased tax liability."
 hero_caption: The pre-file check flags transactions to review and explains each one in plain language.
 

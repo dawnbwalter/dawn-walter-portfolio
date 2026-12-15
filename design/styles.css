@@ -76,6 +76,9 @@ a:hover { color: var(--accent-hover); }
 .case-card__visual { flex: 1 1 420px; min-height: 340px; position: relative; overflow: hidden; background: var(--bg-panel); }
 .case-card__visual img { position: absolute; top: 56px; left: 56px; width: 720px; max-width: none; height: auto; border-radius: 12px 0 0 0; box-shadow: 0 8px 28px rgba(23,23,26,0.12); }
 .case-card__visual img.small { width: 640px; }
+/* card_image_whole: the whole image, scaled down and centred, instead of a cropped corner */
+.case-card__visual--whole { display: flex; align-items: center; justify-content: center; padding: 40px; }
+.case-card__visual--whole img { position: static; width: 100%; max-width: 440px; border-radius: 12px; }
 
 /* Testimonials */
 .testimonials { background: var(--bg-band); padding: 112px 0; }
@@ -144,6 +147,7 @@ a:hover { color: var(--accent-hover); }
 .cs-hero__panel { border-radius: 18px; background: var(--bg-panel); padding: clamp(20px, 4vw, 56px); display: flex; justify-content: center; }
 .cs-hero__panel img { display: block; width: 100%; max-width: 1040px; height: auto; border-radius: 12px; box-shadow: 0 1px 2px rgba(23,23,26,0.06), 0 8px 24px rgba(23,23,26,0.08); }
 .cs-hero__panel img.low-detail { max-width: 560px; border-radius: 10px; background: #FFFFFF; }
+.cs-hero__panel img.half { max-width: 520px; }
 .cs-hero figcaption { margin-top: 14px; font-size: 15px; color: var(--muted); }
 .cs .row > .label { flex: 1 1 260px; }
 .cs .row__body { flex: 999 1 560px; }

@@ -50,7 +50,7 @@ content/             Every word on the site, as Markdown
 
 - **Case study pages.** Front matter supplies the logo, title, hero image and caption, and the "Project" row. Each `##` heading in the body becomes a labelled row (label on the left, content on the right), in the order written. Numbered lists in "What I did" render as the 01 / 02 / 03 steps (`ol.steps`). Bullet lists render as `ul.bullets`. A blockquote (`>`) renders as the larger pull line (`p.pull`). An image with a title renders as `figure.inline-figure` with the title as its caption.
 - **"Next case study"** links to the next file in number order and wraps from the last back to the first. It shows that case study's `title`.
-- **Homepage cards** use the `card_*` fields. `card_image_small: true` uses the narrower image (`img.small`).
+- **Homepage cards** use the `card_*` fields. `card_image_small: true` uses the narrower image (`img.small`). `card_image_whole: true` centres the whole image instead (`.case-card__visual--whole`). `hero_half: true` caps the case study hero at 520px (`img.half`).
 - **Testimonials.** The site adds the curly quotation marks around each quote. `group` controls the filters: `manager`, `xfn` or `peer`.
 - **Tags** (2:1, First Class, Upcoming) come from `tag:` in `about.md`. Removing the line removes the tag.
 - **Flags** in Languages are small inline SVGs (see `design/index.html`). Turn them into a reusable include picked by the codes in `about.md` (`uk`, `de`, `es`, `it`).

@@ -47,7 +47,7 @@ isHome: true
             <span class="case-card__cta">{{ L.read_case_study }}</span>
           </div>
         </div>
-        <div class="case-card__visual"><img{% if cs.card_image_small %} class="small"{% endif %} src="{{ (cs.card_image or cs.hero_image) | img }}" alt=""></div>
+        <div class="case-card__visual{% if cs.card_image_whole %} case-card__visual--whole{% endif %}"><img{% if cs.card_image_small %} class="small"{% endif %} src="{{ (cs.card_image or cs.hero_image) | img }}" alt=""></div>
       </a>
       {%- endfor %}
     </div>

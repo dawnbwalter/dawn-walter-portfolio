@@ -34,8 +34,8 @@ Images go in `design/images/`. In content files, write image paths as `images/fi
 4. Edit the rest of the front matter:
    - `title`: the heading on the page (also used in the "Next case study" link).
    - `page_title`, `description`: browser tab title and link-preview text.
-   - `card_title`, `card_product`, `card_outcome`, `card_image`: the homepage card. Add `card_image_small: true` for the narrower card image.
-   - `logo`, `logo_alt`, `hero_image`, `hero_alt`, `hero_caption`, `project`: the top of the page. Add `hero_low_detail: true` to show the hero image small.
+   - `card_title`, `card_product`, `card_outcome`, `card_image`: the homepage card. Add `card_image_small: true` for the narrower card image, or `card_image_whole: true` to show the whole image scaled down instead of a cropped corner.
+   - `logo`, `logo_alt`, `hero_image`, `hero_alt`, `hero_caption`, `project`: the top of the page. Add `hero_low_detail: true` to show the hero image small, or `hero_half: true` to show it at about half size.
 5. Write the body below the second `---`. Each `## Heading` becomes a row, with the heading as its label on the left.
    - A numbered list (`1.`, `2.`, `3.`) shows as the big 01 / 02 / 03 steps.
    - A bullet list (`-`) shows as bullets.

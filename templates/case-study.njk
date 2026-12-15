@@ -23,7 +23,7 @@ permalink: "/{{ cs.slug }}/index.html"
 
   <figure class="cs-hero wrap">
     <div class="cs-hero__panel">
-      <img{% if cs.hero_low_detail %} class="low-detail"{% endif %} src="{{ cs.hero_image | img }}" alt="{{ cs.hero_alt }}">
+      <img{% if cs.hero_low_detail %} class="low-detail"{% elif cs.hero_half %} class="half"{% endif %} src="{{ cs.hero_image | img }}" alt="{{ cs.hero_alt }}">
     </div>
     {%- if cs.hero_caption %}
     <figcaption>{{ cs.hero_caption | inline | safe }}</figcaption>
