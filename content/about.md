@@ -19,7 +19,7 @@ tools:
   - Jira
   - CMS (WordPress)
   - Claude Cowork/Code
-  - Cursor/Github
+  - GitHub
 
 experience:
   - title: Senior Content Designer
