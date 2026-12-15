@@ -33,9 +33,9 @@ experience:
       - Championed accessible, inclusive content, applying WCAG standards to product decisions and achieving Intuit Accessibility Champion Level 2.
       - Uncovered user needs through user research I participated in and led, and used the insights to shape content decisions, validate approaches, improve comprehension, and build trust.
       - Translated complex tax and accounting concepts into clear, actionable experiences, balancing user comprehension, business goals, regulatory requirements, and product constraints.
-      - Directed content strategy across multidisciplinary product teams, partnering with Product, Design, Engineering, Research, Legal, and Marketing to clarify problems, challenge assumptions, and drive decisions.
+      - Directed content strategy across multidisciplinary teams, partnering with stakeholders in Product, Design, Engineering, Research, Legal, and Marketing to clarify problems, challenge assumptions, and drive decisions.
       - Defined and applied reusable content patterns and design-system guidance, improving consistency across journeys while helping teams solve recurring UX content problems at scale.
-      - Built trusted relationships across a global organisation, establishing content design as an influential product partner and subject-matter authority while collaborating closely with 8 interaction designers.
+      - Built trusted relationships with stakeholders across a global organisation, establishing content design as an influential partner and subject-matter authority, and collaborating closely with 8 interaction designers.
 
   - title: Founder & Lead Content Writer
     dates: Sep 2017 – Jan 2022
