@@ -33,8 +33,7 @@ There were millions of possible variations of these transactions. But they fell 
 ## What I did
 
 1. Partnered with a sales tax compliance expert, who grouped millions of transaction variations into about 15 scenarios and drafted an explanation (why the transaction was flagged) and a suggestion (how to fix it). I revised each one for brand voice, tone and style, and we worked together to keep them technically accurate.
-2. Wrote AI prompt instructions for the content, refining them through repeated rounds of testing, and working with developers so the team could scale the content using generative AI while keeping to brand standards.
-3. Reviewed and improved AI-generated explanations against Intuit's voice and tone standards, giving specific editorial guidance on sentence case, readability, and sentence structure.
+2. Wrote AI prompt instructions for the content, reviewing the outputs against Intuit's voice and tone, and style standards, and refined the prompt through repeated rounds of testing.
 
 ## Outcome
 
